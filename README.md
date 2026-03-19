@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Hi, I'm Ethan — a software engineer focused on backend systems, AI integrations, and automation.<br>I enjoy building tools that solve real problems and experimenting with new technologies.
 
 
